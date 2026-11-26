@@ -2,8 +2,6 @@
 This module contains the code that is used to backfill feature and prediction 
 data.
 """
-import os
-import json
 import pandas as pd
 from loguru import logger
 from argparse import ArgumentParser
@@ -114,7 +112,7 @@ def backfill_predictions(
             )
 
             # Push predictions to hopsworks
-            predictions_feature_group.insert(
+            _ = predictions_feature_group.insert(
                 write_options={"wait_for_job": True}, 
                 features=predictions
             )

@@ -33,7 +33,7 @@ class GeneralConfig(BaseSettings):
     n_features: int = 672
 
     # The number of months in the immediate past for which we will retrieve data 
-    offset: int = 6 
+    offset: int = 3 
     tuning_trials: int = 5
 
     # Hopsworks

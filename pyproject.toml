@@ -9,7 +9,7 @@ dependencies = [
     "comet-ml==3.57.4",
     "confluent-kafka>=2.14.2",
     "geopy>=2.4.1",
-    "hopsworks==5.0.1",
+    "hopsworks==5.2.2",
     "lightgbm>=4.6.0",
     "loguru>=0.7.3",
     "numpy==1.26.4",

@@ -11,7 +11,7 @@ kill:
 	kill -9 $(lsof -t -i :8501)
 
 backfill-features: # Backfilling the Feature Store
-	uv run src/inference_pipeline/backend/backfill_feature_store.py --scenarios start end --target features 
+	uv run src/inference_pipeline/backend/backfill_feature_store.py --scenarios end --target features 
 	
 backfill-predictions:
 	uv run src/inference_pipeline/backend/backfill_feature_store.py --scenarios start end --target predictions
